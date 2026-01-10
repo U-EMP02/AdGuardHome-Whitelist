@@ -33,10 +33,7 @@ updates.cdn-apple.com
 updates-http.cdn-apple.com
 cdn-apple.com
 
-#Apple Relay
+#Apple Private Relay
 ||mask.icloud.com
 ||mask-h2.icloud.com
 ||mask.icloud.com
-||mask.icloud.com^$important,dnsrewrite=nxdomain
-||mask-h2.icloud.com^$important,dnsrewrite=nxdomain
-||mask.icloud.com^$dnsrewrite=nxdomain
