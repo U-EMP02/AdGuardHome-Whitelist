@@ -34,6 +34,9 @@ updates-http.cdn-apple.com
 cdn-apple.com
 
 #Apple Relay
+||mask.icloud.com
+||mask-h2.icloud.com
+||mask.icloud.com
 ||mask.icloud.com^$important,dnsrewrite=nxdomain
 ||mask-h2.icloud.com^$important,dnsrewrite=nxdomain
 ||mask.icloud.com^$dnsrewrite=nxdomain
